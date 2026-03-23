@@ -1,0 +1,21 @@
+Server Error in '/' Application.
+Compilation Error
+Description: An error occurred during the compilation of a resource required to service this request. Please review the following specific error details and modify your source code appropriately.
+
+Compiler Error Message: CS1061: 'ASP.cart_aspx' does not contain a definition for 'btnRemove1_Click' and no extension method 'btnRemove1_Click' accepting a first argument of type 'ASP.cart_aspx' could be found (are you missing a using directive or an assembly reference?)
+
+Source Error:
+
+
+Line 123:        <asp:Label ID="lblQty1" runat="server"></asp:Label>
+Line 124:        <asp:Button ID="btnPlus1" runat="server" Text="+" CssClass="qty-btn" OnClick="btnPlus1_Click" />
+Line 125:        <asp:Button ID="btnRemove1" runat="server" Text="Remove" CssClass="qty-btn" OnClick="btnRemove1_Click" />
+Line 126:    </div>
+Line 127:</div>
+
+Source File: c:\Users\BusinessComputers.in\OneDrive\문서\Visual Studio 2010\Projects\Kidstoystore\Kidstoystore\cart.aspx    Line: 125
+
+
+Show Detailed Compiler Output:
+
+Show Complete Compilation Source:
