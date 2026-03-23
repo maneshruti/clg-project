@@ -1,0 +1,5 @@
+c:\users\businesscomputers.in\onedrive\문서\visual studio 2010\Projects\Kidstoystore\Kidstoystore\bin\Kidstoystore.dll
+c:\users\businesscomputers.in\onedrive\문서\visual studio 2010\Projects\Kidstoystore\Kidstoystore\bin\Kidstoystore.pdb
+c:\users\businesscomputers.in\onedrive\문서\visual studio 2010\Projects\Kidstoystore\Kidstoystore\obj\Debug\Kidstoystore.dll
+c:\users\businesscomputers.in\onedrive\문서\visual studio 2010\Projects\Kidstoystore\Kidstoystore\obj\Debug\Kidstoystore.pdb
+C:\Users\BusinessComputers.in\onedrive\문서\visual studio 2010\Projects\Kidstoystore\Kidstoystore\obj\Debug\Kidstoystore.csprojResolveAssemblyReference.cache

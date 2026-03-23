@@ -1,0 +1,176 @@
+﻿/* ===============================
+   GLOBAL STYLE – Lavender Theme
+================================ */
+
+body {
+    background: linear-gradient(135deg, #F3E8FF, #EADCF8);
+    font-size: .95em;
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #555;
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+
+h1, h2, h3, h4, h5, h6 {
+    color: #6A4BA3;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+h2 {
+    font-size: 1.6em;
+}
+
+/* ===============================
+   PAGE CONTAINER
+================================ */
+
+.page {
+    width: 960px;
+    background-color: #ffffff;
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(138, 95, 191, 0.25);
+    padding-bottom: 20px;
+}
+
+.header {
+    background: linear-gradient(135deg, #D8B4F8, #B784DB);
+    padding: 25px 0;
+    text-align: center;
+    border-radius: 20px 20px 0 0;
+}
+
+.header h1 {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0;
+}
+/* ===============================
+   LOGIN DISPLAY (Top Right)
+================================ */
+
+.loginDisplay {
+    font-size: 1em;
+    text-align: right;
+    padding-top: 10px;
+    color: white;
+}
+
+.loginDisplay a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* ===============================
+   NAVIGATION MENU
+================================ */
+
+div.hideSkiplink {
+    background-color: #8A5FBF;
+    text-align: center;
+}
+
+div.menu {
+    padding: 10px 0;
+}
+
+div.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+div.menu ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+div.menu ul li a,
+div.menu ul li a:visited {
+    background-color: #A66DD4;
+    color: white;
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+div.menu ul li a:hover {
+    background-color: #EADCF8;
+    color: #6A4BA3;
+}
+
+/* ===============================
+   MAIN CONTENT
+================================ */
+
+.main {
+    padding: 20px;
+    min-height: 420px;
+}
+
+/* ===============================
+   FORMS
+================================ */
+
+fieldset {
+    border: none;
+}
+
+input.textEntry,
+input.passwordEntry {
+    width: 320px;
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid #B784DB;
+    outline: none;
+}
+
+input.textEntry:focus,
+input.passwordEntry:focus {
+    border-bottom: 2px solid #6A4BA3;
+}
+
+.submitButton {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    color: #6A4BA3;
+    font-size: 14px;
+}
+
+/* ===============================
+   MISC
+================================ */
+
+.clear {
+    clear: both;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.failureNotification {
+    color: red;
+}
